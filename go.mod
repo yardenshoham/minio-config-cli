@@ -2,7 +2,7 @@ module github.com/yardenshoham/minio-config-cli
 
 go 1.26.9
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/goccy/go-yaml v1.19.2
